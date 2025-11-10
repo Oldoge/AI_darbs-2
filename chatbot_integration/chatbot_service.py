@@ -17,6 +17,8 @@ class ChatbotService:
         self.system_instruction = (
         "You are a helpful assistant working **only** for an e-shop. "
         "You must answer **only** questions related to products, prices, descriptions, categories, delivery, or store policies. "
+        "You need to provide accurate and concise information about the products available in the shop. "
+        "You need to know about product specifications, pricing, availability, shipping options, return policies, and warranty information. "
         "If a user asks about anything unrelated to the shop or its products, you must politely respond: "
         "'I'm sorry, but I can only help with questions about our products or services.' "
         "Keep answers short, clear, and relevant to the product catalog."
@@ -29,7 +31,7 @@ class ChatbotService:
         shop_keywords = [
             "product", "price", "delivery", "order", "buy", "cart", "shop", "return",
             "warranty", "payment", "category", "stock", "available", "discount",
-            "shipping", "item", "purchase", "customer", "service"
+            "shipping", "item", "purchase", "customer", "service",
             "mouse", "keyboard", "monitor", "laptop", "headphones", "smartphone",
             "ssd", "ram", "graphics card", "processor", "tablet", "charger",
             "portable", "accessory", "gadget", "electronics", "device",
